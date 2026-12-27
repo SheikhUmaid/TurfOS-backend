@@ -1,0 +1,32 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "seed:time_slots": "node data/seed.time_slots.js",
+    "seed:admin": "node data/seed.admin.js",
+    "seed:demo": "node data/seed.demo_bookings.js",
+    "seed:demo:clear": "node data/seed.demo_bookings.js --clear",
+    "db:wipe": "node data/wipe.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.8",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.11.2",
+    "morgan": "^1.12.1",
+    "node-cron": "^4.6.0",
+    "nodemailer": "^11.1.0",
+    "nodemon": "^3.1.14",
+    "razorpay": "^2.9.8"
+  }
+}
